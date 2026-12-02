@@ -121,6 +121,7 @@
 [Grammarly](https://www.grammarly.com/) | 基于AI的英文语法检查
 [Hemingway Editor](http://www.hemingwayapp.com/) | 在线英文写作校对网站
 [万千合集站](http://www.hejizhan.com/html/search) | 最专业的学术类资源聚合导航
+[BotsTest](https://botstest.com/) | 查找机器人的规格来源、具身智能模型、数据集与评测基准
 
 ------
 
